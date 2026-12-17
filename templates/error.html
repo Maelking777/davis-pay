@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Erro {{ code }} — DAVIS PAY{% endblock %}{% block content %}<div class="error-page"><span class="eyebrow">DAVIS PAY</span><h1>{{ code }}</h1><p>{{ message }}</p><a class="btn btn-primary" href="{{ url_for('dashboard') if current_user else url_for('index') }}">Voltar</a></div>{% endblock %}

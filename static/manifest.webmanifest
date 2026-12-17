@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "DAVIS PAY — Carteira Digital",
+  "short_name": "DAVIS PAY",
+  "description": "Carteira digital e gestão comercial demonstrativa.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f8fa",
+  "theme_color": "#101d31",
+  "categories": ["finance", "business"],
+  "icons": [
+    {"src": "/static/icons/davis-pay.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
